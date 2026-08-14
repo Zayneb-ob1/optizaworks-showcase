@@ -91,15 +91,6 @@ Deployment availability may vary while the public release is being finalized.
 
 ## Credits
 
-- Product strategy, design, and engineering: **OptizaWorks**
-- Project presentation: **Zayneb-ob1**
-- Institutional names, trademarks, and website previews remain the property of their respective organizations and are shown only as public project references.
-
-## Repository scope
-
-This showcase intentionally contains only:
-
-- `README.md`
-- Public website screenshots in `screenshots/`
-
-It does **not** contain application source code, backend code, environment files, API credentials, database files, private configuration, internal documentation, client records, build output, or dependencies.
+- Client: OptizaWorks
+- Design and development: Zayneb Ouablla
+- Showcase repository: [Zayneb-ob1/optizaworks-showcase](https://github.com/Zayneb-ob1/optizaworks-showcase)
